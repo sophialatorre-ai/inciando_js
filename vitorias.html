@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Futebol</title>
+</head>
+
+<body>
+    <script>
+        function pulalinha() {
+            // função para pular linha
+            document.write("<br>");
+            document.write("<br>");
+        }
+
+        function mostra(frase) {
+            // uma função para aparecer document.write
+            document.write(frase);
+            pulalinha();
+        }
+
+        let vitorias = parseInt(prompt("Entre com o número de vitórias"));
+        let empates = parseInt(prompt("Entre com o número de empates"));
+        // parseInt = nn pode numero quebrado
+
+        let pontos = vitorias * 3 + empates;
+
+        mostra("Os pontos do seu time são: " + pontos + " pontos");
+
+        if (pontos > 28) {
+            mostra("Seu time está melhor do que do ano passado");
+        }
+
+        if (pontos < 28) {
+            mostra("Seu time está pior do que ano passado");
+        }
+
+        if (pontos == 28) {
+            mostra("Seu time está igual ao ano passado");
+        }
+    </script>
+</body>
+
+</html>
